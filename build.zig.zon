@@ -1,0 +1,13 @@
+.{
+    .name = .zio_debug_io_repro,
+    .version = "0.0.0",
+    .fingerprint = 0xc4e3f271724b640c,
+    .minimum_zig_version = "0.17.0",
+    .paths = .{ "build.zig", "build.zig.zon", "src" },
+    .dependencies = .{
+        .zio = .{
+            .url = "git+https://github.com/lalinsky/zio#8ce8b07359b831f2ab1d85b806bbfc01fa04b45a",
+            .hash = "zio-0.20.1-xHbVVBV8MABSpCeuAyE3zoEswgtw9nx0zL0PGYTkvqmT",
+        },
+    },
+}
